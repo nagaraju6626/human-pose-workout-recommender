@@ -1,0 +1,7 @@
+{
+  "name": "Human Pose-Based Workout Recommender",
+  "description": "An AI-powered fitness assistant that analyzes workout posture in real-time, counts repetitions, and provides personalized exercise recommendations using pose estimation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
